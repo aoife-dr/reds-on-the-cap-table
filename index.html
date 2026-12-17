@@ -4,80 +4,108 @@
 <title>Reds on the cap table</title>
 <meta name="description" content="Liverpool footballers, past and present, who back startups, build companies or invest off the pitch. Every deal sourced.">
 <meta property="og:title" content="Liverpool’s starting XI of investors">
-<meta property="og:description" content="Players past and present who back startups and build companies. Pick a shirt to see the deals.">
+<meta property="og:description" content="Players past and present who back startups and build companies. Pick a player to see the deals.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aoife-dr.github.io/reds-on-the-cap-table/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 70'%3E%3Cpath fill='%23c8102e' d='M27 3 5 15l9 20 9-4v36h34V31l9 4 9-20L53 3c-5 8-21 8-26 0Z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--red:light-dark(#c8102e,#7d0a1d);--pitch:light-dark(#a50b24,#5f0615);--deep:light-dark(#3d020c,#240106);--paper:light-dark(#fff,#170205);--ink:light-dark(#250308,#fbe9ea);--mute:light-dark(#6d4449,#c9a3a8);--line:light-dark(#ecd5d8,#45141c);--link:light-dark(#b00c27,#ff9aa6);--gold:#ffe14d}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--red:light-dark(#c8102e,#8c0b20);--pitch:light-dark(#a50b24,#640617);--stripe:light-dark(#ae0e28,#6d081a);--deep:#2b0209;--paper:light-dark(#fff,#1b0307);--ink:light-dark(#250308,#fbe9ea);--mute:light-dark(#6d4449,#c9a3a8);--line:light-dark(#ecd5d8,#45141c);--link:light-dark(#b00c27,#ff9aa6);--gold:#ffe14d}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--red);color:#fff;font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.n,.shirt text{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
-h1{font-size:clamp(40px,5vw,52px);line-height:1;font-weight:800;margin:0 0 12px}
-h2{font-size:clamp(32px,4vw,42px);line-height:1.05;font-weight:800;margin:0 0 8px}
-h3{font-size:26px;line-height:1.1;font-weight:700;margin:0}
-p{margin:0 0 12px;max-width:66ch}
+body{margin:0;background:var(--red);color:#fff;font:16px/1.45 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.n,.yr0{font-family:"Barlow Condensed","Arial Narrow",sans-serif;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,60px);line-height:.98;font-weight:800;margin:0}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:800;margin:0 0 8px}
+h3{font-size:30px;line-height:1.05;font-weight:800;margin:0}
+p{margin:0;max-width:68ch}
 a{color:inherit;text-underline-offset:3px}
 button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
-.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 48px;align-items:start}
-.figs{display:flex;flex-wrap:wrap;gap:8px 28px;margin:18px 0}
-.figs div{font-size:15px}.n{display:block;font-size:44px;font-weight:800;line-height:1}
-#live{font-size:15px;margin:0}
-#pitch{position:relative;aspect-ratio:10/9;background:var(--pitch);border-radius:6px;overflow:hidden}
+img{display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(28px,4vw,60px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+.mast{display:flex;gap:20px;align-items:center;margin-bottom:22px}
+.badge{width:clamp(76px,9vw,116px);flex:none}
+.mast p{margin-top:8px;font-size:18px}
+.figs{margin-left:auto;display:flex;gap:26px;flex:none}.figs div{font-size:15px;line-height:1.2}.n{display:block;font-size:46px;font-weight:800;line-height:1}
+.stage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;align-items:start}
+.cta{display:flex;align-items:center;gap:12px;background:var(--gold);color:#250308;padding:8px 8px 8px 16px;border-radius:8px 8px 0 0;font-weight:600;font-size:18px;line-height:1.2}
+.cta svg{width:26px;flex:none}.cta button{margin-left:auto;flex:none;min-height:44px;padding:0 16px;border:0;border-radius:5px;background:#250308;color:#fff;font-size:16px;font-weight:600}
+.cta button:hover{background:#5a0713}
+#pitch{position:relative;aspect-ratio:1/1.02;background:repeating-linear-gradient(var(--pitch) 0 10%,var(--stripe) 10% 20%);border-radius:0 0 8px 8px;overflow:hidden}
 #pitch>svg{position:absolute;inset:0;width:100%;height:100%}
-.pl{position:absolute;transform:translate(-50%,-50%);width:22%;min-height:44px;padding:0;border:0;background:none;text-align:center;font-weight:600;font-size:clamp(13px,1.2vw,15px);line-height:1.15}
-.shirt{display:block;width:clamp(38px,5.2vw,62px);margin:0 auto 3px}
-.shirt path{fill:#fff}.shirt text{font-size:30px;font-weight:800;fill:#b00c27;text-anchor:middle}
-.pl[aria-pressed=true] .shirt path{fill:var(--gold)}.pl[aria-pressed=true]{color:var(--gold)}
-.cap{font-size:14px;margin:8px 0 0}
-#card{border-top:3px solid #fff;padding-top:16px;margin-top:20px}
-#card .yr{margin:2px 0 10px}
+.pl{position:absolute;transform:translate(-50%,-50%);width:23%;padding:0;border:0;background:none;text-align:center}
+.face{position:relative;display:block;width:clamp(50px,7.2vw,88px);aspect-ratio:1;margin:0 auto -9px}
+.face img{width:100%;height:100%;border-radius:50%;border:3px solid #fff;object-fit:cover;background:#fff;transition:transform .18s}
+.kit{position:absolute;right:-13px;top:-7px;width:36px;height:32px;filter:drop-shadow(0 1px 2px #0006)}
+.kit path{fill:#fff}.kit text{font:800 34px "Barlow Condensed",sans-serif;fill:#b00c27;text-anchor:middle}
+.nm{position:relative;display:inline-block;background:#fff;color:#250308;font-weight:600;font-size:clamp(13px,1.15vw,15px);line-height:1.1;padding:4px 9px;border-radius:5px}
+.pl:hover .face img{transform:scale(1.07)}.pl:hover .nm{background:var(--gold)}
+.pl[aria-pressed=true] .face img{border-color:var(--gold);border-width:5px}.pl[aria-pressed=true] .nm,.pl[aria-pressed=true] .kit path{background:var(--gold);fill:var(--gold)}
+@media(prefers-reduced-motion:no-preference){.fresh .pl:not([aria-pressed=true]) .face::before{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid var(--gold);animation:ping 2.6s ease-out infinite;animation-delay:var(--d)}@keyframes ping{0%{transform:scale(1);opacity:.9}45%,100%{transform:scale(1.4);opacity:0}}}
+.card{background:var(--paper);color:var(--ink);border-radius:8px;overflow:hidden}
+.card a,.paper a{color:var(--link)}
+.who{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;background:var(--deep);color:#fff}
+.who .ph{width:132px;height:132px;object-fit:cover}.who div{padding:10px 14px 10px 0}.who p{font-size:15px;color:#f3c9ce}
+.lead{padding:16px 18px 10px;font-weight:500;font-size:17px}
 ul{list-style:none;margin:0;padding:0}
-#card li{padding:9px 0;border-top:1px solid #ffffff40}
-.dark{background:var(--deep)}
-.row{display:grid;grid-template-columns:150px minmax(0,1fr) 84px;gap:4px 16px;align-items:center;padding:9px 0;border-top:1px solid #ffffff24}
-.row b{font-weight:600}.row small{font-size:14px;color:#f3c9ce;grid-column:2/4}
-.bar{height:20px;background:var(--gold);min-width:3px}.amt{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
-.note{color:#f3c9ce;font-size:15px}
-.paper{background:var(--paper);color:var(--ink)}.paper a{color:var(--link)}
-#filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
-#filters button{min-height:44px;padding:0 16px;border:1px solid var(--link);border-radius:4px;background:none}
-#filters button[aria-pressed=true]{background:#c8102e;border-color:#c8102e;color:#fff}
-#squad{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 40px}
-#squad article{border-top:2px solid var(--link);padding:14px 0 26px}
-#squad .yr{color:var(--mute);font-size:15px;margin:2px 0 8px}#squad li{padding:6px 0;border-top:1px solid var(--line);font-size:15px}
-.fund{white-space:nowrap;font-weight:600}
-.foot p{font-size:15px;max-width:80ch}
-@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}#pitch{aspect-ratio:1/1}}
-@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr) auto}.row .bar{grid-column:1/3;grid-row:2}.row small{grid-column:1/3}#pitch{aspect-ratio:5/6}}
+.deals{padding:0 18px 10px}
+.deals li{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.lg{width:48px;height:48px;border-radius:8px;border:1px solid var(--line);object-fit:cover;background:#fff}
+.lg.t{display:grid;place-items:center;background:light-dark(#2b0209,#6b1422);color:#fff;font:700 20px "Barlow Condensed",sans-serif;border:0}
+.deals b{font-weight:600}.deals small{font-size:15px;color:var(--mute);display:block;line-height:1.35}
+.amt{text-align:right;font-weight:600;line-height:1.15}.amt small{font-size:13px;font-weight:400}
+.dark{background:var(--deep)}.note{color:#f3c9ce}
+#scale{display:flex;flex-wrap:wrap;align-items:flex-end;gap:26px 14px;margin-top:28px}
+#scale figure{margin:0;min-width:78px;display:flex;flex-direction:column;align-items:flex-start}
+#scale .sq{display:grid;place-items:center;overflow:hidden;border-radius:3px}
+#scale figcaption{font-size:14px;line-height:1.25;margin-top:8px;color:#f3c9ce;max-width:130px}#scale figcaption b{display:block;color:#fff;font-weight:600;font-size:15px}#scale strong{color:var(--gold);font-weight:600}
+#time{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:8px;align-items:end;margin-top:28px;border-bottom:2px solid var(--ink)}
+.col{display:flex;flex-direction:column;gap:6px;align-items:center;padding-bottom:8px}
+#years{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:8px}.yr0{text-align:center;font-size:20px;font-weight:700;padding-top:6px}
+.dot{position:relative;width:min(100%,74px);padding:0;border:0;background:none}
+.dot>.lg{width:100%;height:auto;aspect-ratio:1}.dot>.lg.t{font-size:15px;line-height:1;text-align:center;padding:4px 2px 18px}
+.dot img.f{position:absolute;right:-5px;bottom:-5px;width:46%;border-radius:50%;border:2px solid var(--paper)}
+.dot:hover>.lg{outline:3px solid #c8102e}
+.paper{background:var(--paper);color:var(--ink)}.paper .note{color:var(--mute)}
+#filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+#filters button{min-height:44px;padding:0 16px;border:1px solid #fff;border-radius:5px;background:none}
+#filters button[aria-pressed=true]{background:#fff;color:#a50b24;font-weight:600}
+#squad{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,178px),1fr));gap:16px}
+.sq1{display:flex;flex-direction:column;text-align:left;padding:0;border:0;border-radius:8px;overflow:hidden;background:var(--paper);color:var(--ink)}
+.sq1 .ph{width:100%;height:auto;aspect-ratio:1;object-fit:cover}.sq1>span{padding:10px 12px 12px;display:block;width:100%}
+.sq1 b{font:700 22px/1.05 "Barlow Condensed",sans-serif;display:block}.sq1 small{font-size:14px;color:var(--mute);display:block;margin:2px 0 8px}
+.ls{display:flex;gap:5px;flex-wrap:wrap;min-height:30px}.ls .lg{width:30px;height:30px;border-radius:5px}.ls .lg.t{font-size:13px}
+.sq1 u{display:block;margin-top:10px;color:var(--link);font-weight:600;text-underline-offset:3px;font-size:15px}.sq1:hover u{text-decoration-thickness:3px}
+.ph.t{display:grid;place-items:center;background:#e9c3c8;color:#8c0b20;font:800 54px "Barlow Condensed",sans-serif}
+dialog{border:0;padding:0;border-radius:10px;width:min(480px,calc(100vw - 24px));max-height:calc(100dvh - 32px);background:var(--paper);color:var(--ink)}dialog::backdrop{background:#1a0105cc}
+dialog .card{border-radius:0}.x{position:sticky;top:0;z-index:2;display:flex;background:var(--deep);color:#fff;padding:6px;justify-content:space-between}.x button{min-height:44px;border:0;background:none;padding:0 14px;font-weight:600}.x button:hover{text-decoration:underline}
+.foot p{font-size:15px;max-width:82ch;margin-bottom:12px}.foot details{margin-top:8px}.foot summary{cursor:pointer;min-height:44px;font-weight:600;padding:10px 0}.foot li{font-size:14px;padding:3px 0}
+@media(max-width:1000px){.figs{display:none}}
+@media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}#panel{display:none}.face{width:clamp(50px,13vw,84px)}#pitch{aspect-ratio:5/6}
+#time{grid-template-columns:minmax(0,1fr);border:0;gap:0}#years{display:none}.col{flex-direction:row;flex-wrap:wrap;gap:12px;padding:10px 0 10px 58px;position:relative;border-top:1px solid var(--line)}.col::before{content:attr(data-y);position:absolute;left:0;top:20px;font:700 22px "Barlow Condensed",sans-serif;width:46px}.col:empty{display:none}.dot{width:56px}.dot>.lg.t{font-size:13px}}
+@media(max-width:520px){.mast{align-items:flex-start}.mast p{font-size:16px}#pitch{aspect-ratio:5/7}.kit{width:30px;height:27px;right:-11px}.nm{padding:4px 6px}#squad{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 </style></head><body>
-<header class="band"><div class="in top">
-<div><h1>Liverpool’s starting XI of investors</h1>
-<p>Players past and present who back startups, build companies or put their money to work off the pitch. Pick a shirt to see the deals.</p>
-<div class="figs" id="figs"></div>
-<p id="live">Company figures are from Dealroom, as of 17 December 2026.</p>
-<section id="card" aria-live="polite"></section></div>
-<div><div id="pitch"><svg viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="#ffffff70" aria-hidden="true"><g vector-effect="non-scaling-stroke" stroke-width=".4"><path d="M3 3H97V97H3ZM3 50H97M26 3V17H74V3M38 3V8H62V3M26 97V83H74V97M38 97V92H62V97"/><ellipse cx="50" cy="50" rx="12" ry="12"/></g></svg></div>
-<p class="cap">The number on each shirt is how many ventures are listed for that player here. The line-up is our pick, not an official one.</p></div>
-</div></header>
-<section class="band dark"><div class="in"><h2>Oura and Whoop are the biggest names they have backed</h2>
-<p class="note">Total raised by each company from all investors, in US dollars, from Dealroom. It is not what the player put in: those amounts are rarely disclosed.</p>
-<div id="chart"></div><p class="note" id="nofig" style="margin-top:16px"></p></div></section>
-<section class="band paper"><div class="in"><h2>The full squad</h2>
-<div id="filters" role="group" aria-label="Filter players"></div><div id="squad"></div></div></section>
-<footer class="band foot"><div class="in"><h2>How to read this</h2>
-<p>Every deal links to the report or announcement it came from. “Current squad” means the first-team squad in December 2026. Investments are often announced once and never updated, so a listing means the player backed the company, not that they still hold a stake.</p>
-<p>In 2013 We R Interactive also named Gary McAllister, Emile Heskey, John Arne Riise, Robbie Keane and Stewart Downing as shareholders. In 2014 Lucas Leiva and José Enrique joined Luis Suárez in the property vehicle Capital & Centric Investments.</p>
-<p>This is an independent overview and is not connected to Liverpool FC or to the players.</p></div></footer>
+<header class="band"><div class="in">
+<div class="mast"><svg class="badge" viewBox="0 0 200 232" aria-hidden="true"><path d="M100 4 192 26v94c0 58-44 90-92 108C52 210 8 178 8 120V26Z" fill="#fff"/><path d="M100 17 180 36v84c0 50-38 78-80 95-42-17-80-45-80-95V36Z" fill="#8c0b20"/><circle cx="102" cy="184" r="21" fill="#fff"/><path d="M102 184v-21a21 21 0 0 1 20 14.600Z" fill="#ffe14d"/><path d="M102 184 122 177.600A21 21 0 0 1 114.300 201Z" fill="#e8475f"/><g fill="#fff" stroke="#8c0b20" stroke-width="2.500" stroke-linejoin="round"><path transform="rotate(10 118 112) translate(118 112) scale(1) translate(-120 -106)" d="M120 106C124 78 112 50 84 30c-1 9 0 15 3 21-6-4-11-7-16-8 1 10 5 18 11 24-6-2-10-3-15-3 5 14 18 34 53 42Z"/><path d="M166 64c1-5-1-9-5-10l-21-8c-5-8-19-8-23 2-5 13 9 22 7 37-2 17-24 28-40 45l-34 29 30-5c20 6 45 1 56-18 11-20 3-38-3-52-3-8-2-15 5-20l17-1c3 0 5 1 6 5Z"/><path transform="rotate(14 122 116) translate(122 116) scale(.93) translate(-122 -112)" d="M122 112C108 90 84 70 36 58c2 9 6 15 12 20-7 0-12-1-17-3 4 11 11 17 20 21-6 1-11 1-15 0 6 10 16 16 27 18-4 2-8 3-13 3 14 11 46 18 72-5Z"/></g><circle cx="131" cy="49" r="2.600" fill="#8c0b20"/><path d="M98 154v8M112 152v10M90 163h12M105 163h13" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/><g transform="translate(2 1)" fill="none" stroke="#ffe14d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M155 60c-4 8 5 12 1 20s4 11 1 18M155 78c5-1 8-4 9-9M157 88c-5-1-8-4-9-8M158 93c5 0 8-3 10-7"/></g></svg>
+<div><h1>Liverpool’s starting XI of investors</h1><p>The players, past and present, who back startups and build companies.</p></div><div class="figs" id="figs"></div></div>
+<div class="stage"><div><div class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V4.500a1.500 1.500 0 0 1 3 0V10l6 1.300c1.200.3 2 1.200 1.900 2.400L19 21h-8l-5.500-6a1.600 1.600 0 0 1 2.300-2.200L9 14Z"/></svg><span>Pick a player to see what they’ve backed</span><button id="next">Next player</button></div>
+<div id="pitch" class="fresh"><svg viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="#ffffff80" stroke-width=".4" aria-hidden="true"><path d="M3 3H97V97H3ZM3 50H97M26 3V17H74V3M38 3V8H62V3M26 97V83H74V97M38 97V92H62V97"/><ellipse cx="50" cy="50" rx="12" ry="11.700"/></svg></div>
+<p style="font-size:15px;margin-top:8px">The number on each shirt is how many ventures we found. The line-up is our own pick.</p></div>
+<section id="panel" class="card" aria-live="polite"></section></div></div></header>
+<section class="band dark"><div class="in"><h2>The companies they’ve backed, drawn to scale</h2>
+<p class="note">The bigger the square, the more the company has raised in total, from all its investors. What the players put in is rarely disclosed.</p><div id="scale"></div></div></section>
+<section class="band paper"><div class="in"><h2 id="th"></h2><p class="note" id="tn"></p><div id="time"></div><div id="years"></div></div></section>
+<section class="band"><div class="in"><h2>The full squad</h2><div id="filters" role="group" aria-label="Filter players"></div><div id="squad"></div></div></section>
+<footer class="band dark foot"><div class="in"><h2>About this page</h2>
+<p>Company figures are from Dealroom, as of 17 December 2026. Every deal links to the report or announcement it came from. Investments are often announced once and never updated, so a listing means the player backed the company, not that they still hold a stake. “Current squad” means the first-team squad in December 2026.</p>
+<p>In 2013 We R Interactive also named Gary McAllister, Emile Heskey, John Arne Riise, Robbie Keane and Stewart Downing as shareholders. In 2014 Lucas Leiva and José Enrique joined Luis Suárez in the property venture Capital & Centric Investments.</p>
+<p>This is an independent overview. It is not connected to or endorsed by Liverpool FC, the players or the companies shown. Company logos belong to their owners.</p>
+<details><summary>Photo credits</summary><p>Photos are from Wikimedia Commons and have been cropped.</p><ul id="cred"></ul></details></div></footer>
+<dialog id="dlg" aria-label="Player details"><div class="x"><button id="dn">Next player</button><button id="dx">Close</button></div><div id="dc" class="card"></div></dialog>
 <script>
 {
-const S='Dealroom Tools',$=i=>document.getElementById(i);
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-// company: [name, Dealroom id, Dealroom path, total raised in USD when saved]
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// company: [name, Dealroom id, Dealroom path, total raised in USD]
 const C={
 whoop:['Whoop','5bedf0e4-3fe0-4e6c-9df3-a672be0549de','whoop',976750001],
 g4p:['Game4Padel','8daab432-30fe-4591-9a8a-47b7506d7a4c','game4padel',7368675],
@@ -92,7 +120,7 @@ oura:['Oura','a3bfa7a6-1619-47ff-9cc9-056ca47cf1eb','_ura',1255769999],
 insil:['Insilico Medicine','9d4bb92b-3997-434f-819d-77db5a3a954e','insilico_medicine',531500001],
 eight:['Eight Sleep','9035c503-b33c-4011-91a5-dbe7596aa71a','eight_sleep',312144998],
 kabata:['Kabata','74cbf353-3553-4ab6-b007-0fe3207f7e56','kabata',7000001],
-casper:['Casper','115720c3-36d8-4e14-b7c4-e2b25d7d9b96','casper_1',null],
+casper:['Casper','115720c3-36d8-4e14-b7c4-e2b25d7d9b96','casper_1',340780000],
 fanvue:['Fanvue','2ef08338-efcb-431f-ba72-249d17546a18','fanvue',27754700],
 thera:['Therabody','3a0f8cdb-3cdd-445d-a9c1-fcb993c8bbee','therabody',165000000],
 tattoo:['Tattoodo','87d642cf-26e3-4f46-9abd-36463204e2ea','tattoodo',23639999],
@@ -102,7 +130,11 @@ stat:['STATSports','d817bb73-b94f-437e-8916-b2a0391da36a','statsports',0],
 oja:['Oja','7f69d9b5-33b1-4a14-97e4-5acf899eb4f3','oja',3313253],
 sport:['Sportlobster','14a9c47a-4058-45ca-870f-0610a28fc1a7','sportlobster',17030120],
 barin:['Barin Sports','ff972bcc-a386-4d75-bc01-f76a21f3a51e','barinsports',0],
-baller:['Baller League','38423d73-2f53-4cc0-a8d6-5b6e6f682b0d','baller_league',33000000]};
+baller:['Baller League','38423d73-2f53-4cc0-a8d6-5b6e6f682b0d','baller_league',33000000],
+inner:['Inner Circle','','investors/inner_circle_1',null],
+vytal:['Vytal Ventures','','vytal_ventures',null]};
+
+// player: name, short name, years at Liverpool, kinds, pitch position, line, deals [company key or name, what happened, source]
 const WR='https://www.werinteractive.com/press/',UP='https://www.upgame.app/upgameblog/jamesmilneradamlallana';
 // player: name, short name, years at Liverpool, kinds, pitch position, Dealroom investor ids, line, deals [company key or name, what happened, source]
 const P=[
@@ -115,7 +147,7 @@ const P=[
 {n:'Steven Gerrard',y:'1998–2015',k:['startup'],at:[50,53],t:'Held a reported 25% of a bottled-water company whose last accounts showed net liabilities of £542,220.',d:[['Angel Revive','Reported to have put in £371,524; listed as permanently closed in May 2025','https://www.liverpoolecho.co.uk/news/liverpool-news/superhero-waters-backed-steven-gerrard-31629439'],['wer','Shareholder in the maker of I AM PLAYR, 2013',WR]]},
 {n:'Alex Oxlade-Chamberlain',s:'Oxlade-Chamberlain',y:'2017–2023',k:['startup'],at:[77,47],t:'Reported to have put more than £1m into the tracking vests he trained in.',d:[['stat','Invested at a £200m valuation, April 2019','https://statsports.com/article/oxlade-chamberlain-and-sterling-become-statsports-investors']]},
 {n:'Cody Gakpo',y:'2023–now',now:1,k:['startup','founder'],at:[18,20],t:'The most active angel in the current squad. He says he backed seven new startups and several funds in 2025.',id:['7a745b12-f626-4d58-ba3a-cbfdec4a349f','c0ca8f6c-f4fa-4031-9bf1-7ed68dd19ff4'],d:[['CMG Nexus','Founded his investment company in 2023','https://linkedin.com/in/codygakpo'],['brick','$8m seed led by Northzone, January 2026','https://www.brickanta.com/resources/blog/brickanta-seed-announcement'],['ahead','$6m seed led by RTP Global, January 2026','https://businesscloud.co.uk/news/liverpool-fc-star-makes-health-investment'],['jj','$20m seed led by Creandum, 2025','https://www.daveockop.com/latest-news/cody-gakpo-expands-footprint-in-venture-investing'],['sea','Invested in the desalination company, 2025','https://www.daveockop.com/latest-news/cody-gakpo-expands-footprint-in-venture-investing'],['score','$13m Series A led by 20VC and Seven Seven Six, May 2025','https://www.prolificnorth.co.uk/news/liverpools-gakpo-joins-varane-alex-morgan-and-ada-hegerberg-in-13m-sports-tech-fundraise'],['fyxer','$10m Series A led by 20VC, 2025','https://www.linkedin.com/posts/codygakpo_im-fascinated-by-innovative-ideas-and-the-activity-7318581159871844352-EYFP'],['Prosper','£4m round for the wealth app, January 2025','https://www.daveockop.com/latest-news/cody-gakpo-makes-investment-in-football-business']]},
-{n:'Peter Crouch',y:'2005–2008',k:['startup','founder'],at:[50,17],t:'Co-founded an investment platform. He says it led Fanvue’s Series A.',id:['0d5a9cf6-31d9-4102-ace7-e6e6410310ba'],d:[['Inner Circle','Co-founded the investment platform with James Cox, 2025','https://www.iccap.co/'],['fanvue','Series A led through Inner Circle','https://www.linkedin.com/posts/peter-crouch-0a4399402_creatoreconomy-fanvue-venturecapital-activity-7481040995976024064-6AUD'],['Vytal Ventures','Co-founded the health and fitness studio, April 2026','https://businesscloud.co.uk/news/football-legend-peter-crouch-signs-up-for-new-founder-led-startup/']]},
+{n:'Peter Crouch',y:'2005–2008',k:['startup','founder'],at:[50,17],t:'Co-founded an investment platform. He says it led Fanvue’s Series A.',id:['0d5a9cf6-31d9-4102-ace7-e6e6410310ba'],d:[['inner','Co-founded the investment platform with James Cox, 2025','https://www.iccap.co/'],['fanvue','Series A led through Inner Circle','https://www.linkedin.com/posts/peter-crouch-0a4399402_creatoreconomy-fanvue-venturecapital-activity-7481040995976024064-6AUD'],['vytal','Co-founded the health and fitness studio, April 2026','https://businesscloud.co.uk/news/football-legend-peter-crouch-signs-up-for-new-founder-led-startup/']]},
 {n:'Daniel Sturridge',y:'2013–2019',k:['startup'],at:[82,20],t:'In 2021 he said he had made seven or eight investments and wanted to be an active investor for a long time.',d:[['casper','His first startup investment','https://www.insidermedia.com/news/national/sturridge-on-his-approach-to-backing-game-changing-companies'],['oura','His second investment','https://www.insidermedia.com/news/national/sturridge-on-his-approach-to-backing-game-changing-companies'],['insil','Backed the AI drug discovery company','https://www.insidermedia.com/news/national/sturridge-on-his-approach-to-backing-game-changing-companies'],['Jinx','Seed round, November 2019','https://www.crunchbase.com/person/daniel-andre-sturridge'],['eight','Strategic round, June 2021','https://www.prnewswire.com/news-releases/eight-sleep-announces-strategic-investment-to-revolutionize-sleep-fitness-movement-301308655.html'],['kabata','$2m round, May 2022','https://startupintros.com/news/2022-05-01-kabata-seed']]},
 {n:'Alexander Isak',y:'2025–now',now:1,k:['startup'],t:'Invested in a Stockholm edtech company with a childhood friend while at Newcastle.',d:[['dugga','Investing partner in the digital exam platform','https://dugga.com/resources/news/isak-invests-in-edtech-dugga']]},
 {n:'Raheem Sterling',y:'2012–2015',k:['startup'],t:'Invested in STATSports in the same round as Oxlade-Chamberlain.',id:['3cbec7ab-c8cb-4f85-a9d1-174769054136'],d:[['stat','Reported £1m-plus investment, April 2019','https://statsports.com/article/oxlade-chamberlain-and-sterling-become-statsports-investors'],['oja','Angel investor; entered administration in July 2023','https://palmares.vc/deals']]},
@@ -132,30 +164,54 @@ const P=[
 {n:'Mohamed Salah',y:'2017–2026',k:['property'],t:'Four UK companies with about $47m in net assets. No disclosed startup deals.',d:[['MOS Real Estate and others','Commercial and property holdings','https://www.forbesmiddleeast.com/industry/business/mohamed-salahs-wife-now-runs-four-uk-companies-tied-to-his-investments']]},
 {n:'Robbie Fowler',y:'1993–2001, 2006–2007',k:['property','founder'],t:'The original footballer-landlord, with his own terrace chant.',d:[['Robbie Fowler Property Academy','Built a North West housing portfolio, then taught others','https://www.business-live.co.uk/enterprise/sport-stars-including-andy-murray-21566753']]}
 ];
-const val={},extra={};let sel='Cody Gakpo',flt='all';
-const amt=k=>k in val?val[k]:C[k][3];
+
+// photo: [file, photographer, licence, licence link, source page]
+const F={"Robbie Fowler": ["robbie-fowler", "Jonesy702", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Fowler,_Robbie.jpg"], "Chris Kirkland": ["chris-kirkland", "Dan Farrimond", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:Chris_Kirkland_Aug_2010.jpg"], "Daniel Agger": ["daniel-agger", "Ilya Khokhlov", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Daniel_Agger_20120613.jpg"], "Adam Lallana": ["adam-lallana", "PANNATHORN SUKMANONT", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "https://commons.wikimedia.org/wiki/File:Adam_Lallana_in_Bangkok_(19721313015).jpg"], "Raheem Sterling": ["raheem-sterling", "Антон Зайцев", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Raheem_Sterling_2018.jpg"], "Virgil van Dijk": ["virgil-van-dijk", "Ailura", "CC BY-SA 3.0 at", "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en", "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8876_(cropped).jpg"], "Steven Gerrard": ["steven-gerrard", "Эдгар Брещанов", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Steven_Gerrard_2018.jpg"], "Daniel Sturridge": ["daniel-sturridge", "Eric The Fish from UK", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:LFC_Parade_2019_01_Daniel_Sturridge.jpg"], "Michael Owen": ["michael-owen", "David Seow", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Michael_Owen.jpg"], "Peter Crouch": ["peter-crouch", "CFC Unofficial (Debs), Danyele", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "https://commons.wikimedia.org/wiki/File:Chelsea_3_Stoke_0_(13677350585)_-_Peter_Crouch_(cropped).jpg"], "James Milner": ["james-milner", "Steffen Prößdorf", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2223_by_Stepro.jpg"], "Alex Oxlade-Chamberlain": ["alex-oxlade-chamberlain", "Beşiktaş JK", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:Alex_Oxlade-Chamberlain_(cropped).jpg"], "Trent Alexander-Arnold": ["trent-alexander-arnold", "Антон Зайцев", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Trent_Alexander-Arnold_2018_(cropped).jpg"], "Diogo Jota": ["diogo-jota", "Timmy96", "CC0", "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "https://commons.wikimedia.org/wiki/File:Diogo_Jota_2025_Cropped.jpg"], "Jamie Carragher": ["jamie-carragher", "Ludovic Péron", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Jamie_Carragher_(cropped).jpg"], "Alexander Isak": ["alexander-isak", "Mikael Hervestad", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Alexander_Isak_-_Sweden_-_Greece21_(cropped).jpg"], "Ibrahima Konaté": ["ibrahima-konate", "Bryan Berlin", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Ibrahima_Konate_France_v_Senegal_16_June_2026-516_(cropped).jpg"], "Sadio Mané": ["sadio-mane", "Bryan Berlin", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg"], "Jordan Henderson": ["jordan-henderson", "Bryan Berlin", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Jordan_Henderson_England_v_Ghana_23_June_2026-029_(cropped).jpg"], "Mohamed Salah": ["mohamed-salah", "Bryan Berlin", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg"], "Cody Gakpo": ["cody-gakpo", "Zafer", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_Liverpool_FC_20261103_(1)_(cropped).JPG"], "Luis Suárez": ["luis-suarez", "The White House", "Public domain", "", "https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_2026_(cropped).jpg"]};
+const BG={"g4p": "#232122", "thera": "#e1a38a", "eight": "#000000", "wer": "#ffffff", "tattoo": "#ffffff", "score": "#060606", "baller": "#0d0d0d", "kabata": "#000000", "sea": "#033341", "inner": "#000000", "vytal": "#050a0e", "casper": "#00227b", "barin": "#ffffff", "dugga": "#ff6b11", "ahead": "#93b6ee", "oja": "#f8ab35", "brick": "#e5e1d6", "stat": "#000000", "jj": "#ffffff", "upgame": "#313564", "fyxer": "#ff5a3a", "sport": "#ffffff", "oura": "#19191b", "fanvue": "#49f265", "whoop": "#ffffff", "insil": "#ffffff"};
+// year each investment was made or announced; investments with no stated date are left out
+const Y={'Chris Kirkland|Yapa':2020,'James Milner|upgame':2021,'Adam Lallana|upgame':2021,'Daniel Agger|tattoo':2022,'Virgil van Dijk|whoop':2022,'Virgil van Dijk|g4p':2022,'Trent Alexander-Arnold|thera':2021,'Trent Alexander-Arnold|WWVentures':2022,'Trent Alexander-Arnold|Alpine F1 Team':2023,'Steven Gerrard|wer':2013,'Jamie Carragher|wer':2013,'Jordan Henderson|wer':2013,'Alex Oxlade-Chamberlain|stat':2019,'Raheem Sterling|stat':2019,'Cody Gakpo|brick':2026,'Cody Gakpo|ahead':2026,'Cody Gakpo|jj':2025,'Cody Gakpo|sea':2025,'Cody Gakpo|score':2025,'Cody Gakpo|fyxer':2025,'Cody Gakpo|Prosper':2025,'Daniel Sturridge|Jinx':2019,'Daniel Sturridge|eight':2021,'Daniel Sturridge|kabata':2022,'Michael Owen|sport':2013,'Michael Owen|GCOX':2018,'Michael Owen|barin':2023,'Diogo Jota|Galaxy Racer':2023,'Diogo Jota|baller':2025};
+let sel='Cody Gakpo',flt='all';
 const usd=v=>v>=1e9?'$'+(v/1e9).toFixed(2)+'bn':v>=1e7?'$'+Math.round(v/1e6)+'m':'$'+(v/1e6).toFixed(1)+'m';
 const ext=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
-const dr=p=>'https://app.dealroom.co/companies/'+encodeURIComponent(p);
-const deals=p=>'<ul>'+p.d.map(([c,w,u])=>{const x=C[c],v=x&&amt(c);return `<li><b>${x?ext(dr(x[2]),esc(x[0])):esc(c)}</b>${v?` <span class="fund">· ${usd(v)} raised</span>`:''}<br>${esc(w)}. ${ext(u,'Source')}</li>`}).join('')+(extra[p.n]||[]).map(e=>`<li><b>${ext(dr(e.path),esc(e.name))}</b><br>Newly listed in this player’s Dealroom portfolio.</li>`).join('')+'</ul>';
-const count=p=>p.d.length+(extra[p.n]||[]).length;
-function draw(){
- const named=new Set(P.flatMap(p=>p.d.map(d=>d[0])));
- $('figs').innerHTML=[[P.length,'players'],[P.filter(p=>p.now).length,'in the current squad'],[named.size,'ventures']].map(([n,l])=>`<div><span class="n">${n}</span>${l}</div>`).join('');
- document.querySelectorAll('.pl').forEach(b=>{const p=P[b.dataset.i];b.setAttribute('aria-pressed',p.n===sel);b.querySelector('text').textContent=count(p)});
- const p=P.find(p=>p.n===sel);
- $('card').innerHTML=`<h3>${esc(p.n)}</h3><p class="yr">Liverpool ${esc(p.y)}</p><p>${esc(p.t)}</p>${deals(p)}`;
- const rows=Object.keys(C).filter(k=>amt(k)>0).sort((a,b)=>amt(b)-amt(a)),max=amt(rows[0]);
- $('chart').innerHTML=rows.map(k=>`<div class="row"><b>${esc(C[k][0])}</b><div class="bar" style="width:${(amt(k)/max*100).toFixed(2)}%"></div><span class="amt">${usd(amt(k))}</span><small>${P.filter(p=>p.d.some(d=>d[0]===k)).map(p=>esc(p.n)).join(', ')}</small></div>`).join('');
- const none=Object.keys(C).filter(k=>!amt(k)).map(k=>C[k][0]);
- $('nofig').textContent=none.length?'No funding total shown for '+none.join(', ')+'.':'';
- $('squad').innerHTML=P.filter(p=>flt==='all'||(flt==='now'?p.now:p.k.includes(flt))).map(p=>`<article><h3>${esc(p.n)}</h3><p class="yr">${esc(p.y)}${p.now?' · current squad':''}</p><p>${esc(p.t)}</p>${deals(p)}</article>`).join('');
-}
-P.forEach((p,i)=>{if(!p.at)return;const b=document.createElement('button');b.className='pl';b.dataset.i=i;b.style.left=p.at[0]+'%';b.style.top=p.at[1]+'%';
- b.innerHTML=`<svg class="shirt" viewBox="0 0 80 70" aria-hidden="true"><path d="M27 3 5 15l9 20 9-4v36h34V31l9 4 9-20L53 3c-5 8-21 8-26 0Z"/><text x="40" y="51"></text></svg>${esc(p.s||p.n.replace(/^\S+ /,''))}`;
- b.onclick=()=>{sel=p.n;draw();if(innerWidth<861)$('card').scrollIntoView({block:'nearest'})};$('pitch').append(b)});
+const dr=p=>'https://app.dealroom.co/'+(p.includes('/')?p:'companies/'+p);
+const ini=s=>s.replace(/[^\p{L}\p{N} ]/gu,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+const nm=c=>C[c]?C[c][0]:c,last=p=>p.s||p.n.replace(/^\S+ /,'');
+const logo=(c,full)=>C[c]?`<img class="lg" src="img/logos/${c}.png" alt="${esc(nm(c))}" width="48" height="48">`:`<span class="lg t"${full?'':` role="img" aria-label="${esc(c)}"`}>${esc(full?c.replace(" Team",""):ini(c))}</span>`;
+const src=p=>F[p.n]&&`img/players/${F[p.n][0]}.jpg`;
+const photo=p=>src(p)?`<img class="ph" src="${src(p)}" alt="" width="400" height="400">`:`<span class="ph t" aria-hidden="true">${ini(p.n)}</span>`;
+const card=p=>`<div class="who">${photo(p)}<div><h3>${esc(p.n)}</h3><p>Liverpool ${esc(p.y)}${p.now?', current squad':''}</p></div></div><p class="lead">${esc(p.t)}</p><ul class="deals">${p.d.map(([c,w,u])=>{const x=C[c];return `<li>${logo(c)}<div><b>${x?ext(dr(x[2]),esc(x[0])):esc(c)}</b><small>${esc(w)}. ${ext(u,'Source')}</small></div>${x&&x[3]?`<span class="amt">${usd(x[3])}<small>raised</small></span>`:''}</li>`}).join('')}</ul>`;
+const small=matchMedia('(max-width:860px)');
+function show(n,pop){sel=n;const p=P.find(p=>p.n===n),h=card(p);
+ document.querySelectorAll('.pl').forEach(b=>b.setAttribute('aria-pressed',P[b.dataset.i].n===n));
+ if(p.at)$('panel').innerHTML=h;
+ if(pop){$('dc').innerHTML=h;if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0}}
+const pick=n=>{$('pitch').classList.remove('fresh');show(n,small.matches)};
+const step=l=>l[(l.findIndex(p=>p.n===sel)+1)%l.length].n;
+$('next').onclick=()=>pick(step(P.filter(p=>p.at)));
+$('dn').onclick=()=>show(step(P),true);$('dx').onclick=()=>$('dlg').close();
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+P.forEach((p,i)=>{if(!p.at)return;const b=document.createElement('button');b.className='pl';b.id='pl-'+i;b.dataset.i=i;b.style.cssText=`left:${p.at[0]}%;top:${p.at[1]-1}%;--d:${(i%5)*.35}s`;
+ b.innerHTML=`<span class="face"><img src="${src(p)}" alt="" width="88" height="88"><svg class="kit" viewBox="0 0 80 70" aria-hidden="true"><path d="M27 3 5 15l9 20 9-4v36h34V31l9 4 9-20L53 3c-5 8-21 8-26 0Z"/><text x="40" y="52">${p.d.length}</text></svg></span><span class="nm">${esc(last(p))}</span>`;
+ b.setAttribute('aria-label',`${p.n}, ${p.d.length} venture${p.d.length>1?'s':''}`);b.onclick=()=>pick(p.n);$('pitch').append(b)});
+$('figs').innerHTML=[[P.length,'players'],[P.filter(p=>p.now).length,'current squad'],[new Set(P.flatMap(p=>p.d.map(d=>d[0]))).size,'ventures']].map(([n,l])=>`<div><span class="n">${n}</span>${l}</div>`).join('');
+// area of each square is proportional to funding
+const rows=Object.keys(C).filter(k=>C[k][3]>0).sort((a,b)=>C[b][3]-C[a][3]);
+function scale(){const m=innerWidth<521?170:innerWidth<861?210:250;
+$('scale').innerHTML=rows.map(k=>{const s=Math.max(4,m*Math.sqrt(C[k][3]/C[rows[0]][3])),l=Math.min(s,s>100?100:s);return `<figure><div class="sq" style="width:${s.toFixed(1)}px;height:${s.toFixed(1)}px;background:${BG[k]}"><img src="img/logos/${k}.png" alt="" width="${l.toFixed(1)}" height="${l.toFixed(1)}"></div><figcaption><b>${esc(nm(k))}</b><strong>${usd(C[k][3])}</strong><br>${P.filter(p=>p.d.some(d=>d[0]===k)).map(p=>esc(last(p))).join(', ')}</figcaption></figure>`}).join('')}
+scale();addEventListener('resize',scale);
+const T=Object.entries(Y).map(([k,y])=>{const[a,c]=k.split('|');return{y,c,p:P.find(p=>p.n===a)}});
+const ys=T.map(t=>t.y),y0=Math.min(...ys),y1=Math.max(...ys),yrs=[...Array(y1-y0+1)].map((_,i)=>y0+i);
+const per=yrs.map(y=>T.filter(t=>t.y===y)),top=per.reduce((a,b)=>b.length>a.length?b:a),g=top.filter(t=>t.p.n==='Cody Gakpo').length;
+$('th').textContent=`${top[0].y} was the busiest year, and Gakpo made ${g} of the ${top.length} deals`;
+$('tn').textContent=`${T.length} investments with a known date, by year. Each tile shows the company and the player. Pick one for the details.`;
+for(const e of ['time','years'])$(e).style.setProperty('--cols',yrs.length);
+$('time').innerHTML=per.map((l,i)=>`<div class="col" data-y="${yrs[i]}">${l.map(t=>`<button class="dot" data-n="${esc(t.p.n)}" aria-label="${esc(t.p.n)}, ${esc(nm(t.c))}, ${t.y}" title="${esc(t.p.n)}: ${esc(nm(t.c))}">${logo(t.c,1)}<img class="f" src="${src(t.p)}" alt=""></button>`).join('')}</div>`).join('');
+$('years').innerHTML=yrs.map(y=>`<div class="yr0">${y}</div>`).join('');
+$('time').onclick=$('squad').onclick=e=>{const b=e.target.closest('[data-n]');if(b)show(b.dataset.n,true)};
+function squad(){$('squad').innerHTML=P.filter(p=>flt==='all'||(flt==='now'?p.now:p.k.includes(flt))).map(p=>`<button class="sq1" data-n="${esc(p.n)}">${photo(p)}<span><b>${esc(p.n)}</b><small>${esc(p.y)}</small><span class="ls">${p.d.map(d=>logo(d[0])).join('')}</span><u>See ${p.d.length>1?p.d.length+' ventures':'venture'}</u></span></button>`).join('')}
 $('filters').innerHTML=[['all','Everyone'],['now','Current squad'],['startup','Startup investors'],['founder','Founders'],['property','Property']].map(([k,l])=>`<button id="f-${k}" data-k="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
-$('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;flt=b.dataset.k;document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()};
-draw();
+$('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;flt=b.dataset.k;document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));squad()};
+$('cred').innerHTML=P.filter(p=>F[p.n]).map(p=>{const f=F[p.n];return `<li>${esc(p.n)}: ${ext(f[4],esc(f[1]))}, ${f[3]?ext(f[3],esc(f[2])):esc(f[2])}</li>`}).join('');
+squad();show(sel);
 }
 </script></body></html>
