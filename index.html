@@ -131,8 +131,8 @@ oja:['Oja','7f69d9b5-33b1-4a14-97e4-5acf899eb4f3','oja',3313253],
 sport:['Sportlobster','14a9c47a-4058-45ca-870f-0610a28fc1a7','sportlobster',17030120],
 barin:['Barin Sports','ff972bcc-a386-4d75-bc01-f76a21f3a51e','barinsports',0],
 baller:['Baller League','38423d73-2f53-4cc0-a8d6-5b6e6f682b0d','baller_league',33000000],
-inner:['Inner Circle','','investors/inner_circle_1',null],
-vytal:['Vytal Ventures','','vytal_ventures',null]};
+inner:['Inner Circle','0d5a9cf6-31d9-4102-ace7-e6e6410310ba','investors/inner_circle_1',null],
+vytal:['Vytal Ventures','caf919cb-eaee-4430-acba-ee2b0cb63a69','vytal_ventures',null]};
 
 // player: name, short name, years at Liverpool, kinds, pitch position, line, deals [company key or name, what happened, source]
 const WR='https://www.werinteractive.com/press/',UP='https://www.upgame.app/upgameblog/jamesmilneradamlallana';
@@ -173,13 +173,13 @@ const Y={'Chris Kirkland|Yapa':2020,'James Milner|upgame':2021,'Adam Lallana|upg
 let sel='Cody Gakpo',flt='all';
 const usd=v=>v>=1e9?'$'+(v/1e9).toFixed(2)+'bn':v>=1e7?'$'+Math.round(v/1e6)+'m':'$'+(v/1e6).toFixed(1)+'m';
 const ext=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
-const dr=p=>'https://app.dealroom.co/'+(p.includes('/')?p:'companies/'+p);
+const dr=x=>'https://dealroom.app/'+(x[2].startsWith('investors/')?'investors/':'companies/')+x[1];
 const ini=s=>s.replace(/[^\p{L}\p{N} ]/gu,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 const nm=c=>C[c]?C[c][0]:c,last=p=>p.s||p.n.replace(/^\S+ /,'');
 const logo=(c,full)=>C[c]?`<img class="lg" src="img/logos/${c}.png" alt="${esc(nm(c))}" width="48" height="48">`:`<span class="lg t"${full?'':` role="img" aria-label="${esc(c)}"`}>${esc(full?c.replace(" Team",""):ini(c))}</span>`;
 const src=p=>F[p.n]&&`img/players/${F[p.n][0]}.jpg`;
 const photo=p=>src(p)?`<img class="ph" src="${src(p)}" alt="" width="400" height="400">`:`<span class="ph t" aria-hidden="true">${ini(p.n)}</span>`;
-const card=p=>`<div class="who">${photo(p)}<div><h3>${esc(p.n)}</h3><p>Liverpool ${esc(p.y)}${p.now?', current squad':''}</p></div></div><p class="lead">${esc(p.t)}</p><ul class="deals">${p.d.map(([c,w,u])=>{const x=C[c];return `<li>${logo(c)}<div><b>${x?ext(dr(x[2]),esc(x[0])):esc(c)}</b><small>${esc(w)}. ${ext(u,'Source')}</small></div>${x&&x[3]?`<span class="amt">${usd(x[3])}<small>raised</small></span>`:''}</li>`}).join('')}</ul>`;
+const card=p=>`<div class="who">${photo(p)}<div><h3>${esc(p.n)}</h3><p>Liverpool ${esc(p.y)}${p.now?', current squad':''}</p></div></div><p class="lead">${esc(p.t)}</p><ul class="deals">${p.d.map(([c,w,u])=>{const x=C[c];return `<li>${logo(c)}<div><b>${x?ext(dr(x),esc(x[0])):esc(c)}</b><small>${esc(w)}. ${ext(u,'Source')}</small></div>${x&&x[3]?`<span class="amt">${usd(x[3])}<small>raised</small></span>`:''}</li>`}).join('')}</ul>`;
 const small=matchMedia('(max-width:860px)');
 function show(n,pop){sel=n;const p=P.find(p=>p.n===n),h=card(p);
  document.querySelectorAll('.pl').forEach(b=>b.setAttribute('aria-pressed',P[b.dataset.i].n===n));
